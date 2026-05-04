@@ -1,1 +1,7 @@
 # lektion-2026-04-21
+
+# Inspelning
+
+- [Del 1](https://zocom-my.sharepoint.com/:v:/g/personal/linus_ilbratt_zocom_se/IQCWho_dOER6QLSeYEUYrhcnAYkggxU2jiR6VlaZGJpP-G4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=ujzXGE)
+
+- [Del 2](https://zocom-my.sharepoint.com/:v:/g/personal/linus_ilbratt_zocom_se/IQCtXwqD_mAcQaAZYbs2zmdOAQOezqBNRFXHyrwmZPOdQjw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=4Ylah4)
